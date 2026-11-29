@@ -1,1 +1,11 @@
-"CNAME": "simonsherpali.github.io"
+{
+  "description": "Personal portfolio of Simon, CSIT student",
+  "owner": {
+    "repo": "https://github.com/simonsherpali/Simon-s-Portfolio",
+    "email": "simonsherpali2024@gmail.com"
+  },
+  "record": {
+    "CNAME": "simonsherpali.github.io"
+  },
+  "proxied": false
+}
