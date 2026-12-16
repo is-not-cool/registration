@@ -1,0 +1,22 @@
+{
+    "owner": {
+        "username": "AlexSuperStar-kyber",
+        "email": "lachtikav2013@gmail.com",
+        "repo": "https://github.com"
+    },
+    "records": {
+        "NS": [
+            "ns1.desec.io",
+            "ns2.desec.org"
+        ],
+        "DS": [
+            {
+                "key_tag": 56235,
+                "algorithm": 13,
+                "digest_type": 2,
+                "digest": "0f31b8924c48364e2e29d4c6a3845c439d716164f005691e09da4a39e761d748"
+            }
+        ]
+    },
+    "proxied": false
+}
