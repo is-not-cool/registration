@@ -1,12 +1,11 @@
 {
     "owner": {
-        "username": "Poochley123",
-        "email": "poochley123@proton.me"
+        "username": "Poochley1234",
+        "email": "poochley123@proton.me",
     },
 
     "records": {
-        "CNAME": "wisp-server-link.onrender.com"
+        "A": ["15.204.247.166"],
     },
-
     "proxied": false
 }
