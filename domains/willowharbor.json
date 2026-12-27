@@ -1,11 +1,10 @@
 {
   "description": "Email forwarding only via Forward Email",
-  "domain": "willowharbor.is-not.cool",
   "owner": {
     "username": "tom2126-512515125fa",
     "email": "isnotcool@mltt.loc.cc"
   },
-  "record": {
+  "records": {
     "MX": [
       "mx1.forwardemail.net",
       "mx2.forwardemail.net"
