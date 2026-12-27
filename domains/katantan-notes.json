@@ -1,0 +1,12 @@
+{
+  "description": "Personal study notes and portfolio",
+  "domain": "katantan-notes.is-not.cool",
+  "owner": {
+    "username": "katantan6",
+    "email": "for314proxy@proton.me"
+  },
+  "record": {
+    "CNAME": "katantan6.github.io"
+  },
+  "proxied": false
+}
