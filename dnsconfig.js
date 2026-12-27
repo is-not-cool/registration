@@ -28,6 +28,10 @@ for (var idx in domains) {
   var domainData = domains[idx].data;
   var proxyState = proxy.off; // disabled by default
 
+  if (!domainData || !domainData.records) {
+    continue;
+  }
+
   if (!commit[domainData.domain]) {
     commit[domainData.domain] = [];
   }
@@ -106,5 +110,5 @@ var ignored = [
 ];
 
 for (var domainName in commit) {
-  D(rootDomain, regNone, providerCf, commit, ignored);
+  D(domainName, regNone, providerCf, commit[domainName], ignored);
 }
