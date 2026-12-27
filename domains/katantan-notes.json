@@ -5,7 +5,7 @@
     "username": "katantan6",
     "email": "for314proxy@proton.me"
   },
-  "record": {
+  "records": {
     "CNAME": "katantan6.github.io"
   },
   "proxied": false
