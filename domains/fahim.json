@@ -6,5 +6,6 @@
     },
     "records": {
         "CNAME": "i-miss-chaos.github.io"
-    }
+    },
+  "proxied": false
 }
