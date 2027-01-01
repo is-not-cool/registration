@@ -1,9 +1,10 @@
 {
     "owner": {
         "username": "i-miss-chaos",
-        "email": "mdtawhidulislamfahim123@tutamail.com"
+        "email": "mdtawhidulislamfahim123@tutamail.com",
+        "repo": "https://github.com/i-miss-chaos/i-miss-chaos.github.io"
     },
     "records": {
-        "CNAME": ["94ae0d42580eb9a3.vercel-dns-017.com."]
+        "CNAME": ["i-miss-chaos.github.io"]
     }
 }
